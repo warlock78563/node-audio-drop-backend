@@ -1,0 +1,10 @@
+ssh root@134.209.255.138
+FrictionVentures123!ideadrop
+
+vi .env
+
+pm2 status
+
+pm2 restart
+
+pm2 logs
